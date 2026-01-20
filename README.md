@@ -48,6 +48,10 @@
 *   **流程**: 用户请求删除 -> AI 尝试调用 -> 系统拦截并要求确认 -> 用户点击确认 -> 执行删除。
 *   **逻辑实现**: [src/tools/file-tool.ts](src/tools/file-tool.ts)
 
+
+
+### 完整交互效果可参考Trip Buddy项目演示视频：[点击查看视频](https://www.bilibili.com/video/BV1QfrWBsE2z)
+
 ## 🛠️ 技术栈
 
 - **框架**: [Next.js 15](https://nextjs.org/) (App Router)
